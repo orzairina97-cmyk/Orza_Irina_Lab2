@@ -8,6 +8,14 @@ namespace Orza_Irina_Lab2.Models
         public string? FirstName { get; set; }
         public string? LastName { get; set; }
 
+        [Display(Name = "Full Name")]
+        public string FullName
+        {
+            get
+            {
+                return FirstName + " " + LastName;
+            }
+        }
         [ScaffoldColumn(false)]
         public ICollection<Book>? Books { get; set; }
     }
